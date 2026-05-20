@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parthiv Patel — Backend Full Stack Developer</title>
+    <meta name="description" content="Parthiv Patel — Backend-Focused Full Stack Developer specializing in FastAPI, Django, React, and AI/GenAI solutions." />
+    <meta name="author" content="Parthiv Patel" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Canvas for particle/mesh animation -->
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Noise overlay -->
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- Floating orbs -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+    <div class="orb orb-3" aria-hidden="true"></div>
+
+    <!-- ======= NAV ======= -->
+    <header class="site-header" id="site-header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <a class="brand" href="#top" id="brand-name" aria-label="Home">PP</a>
+            <ul class="nav-links" id="nav-links" role="list">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+            </ul>
+            <button class="menu-btn" aria-label="Toggle navigation menu" id="menu-btn" aria-expanded="false">
+                <span class="menu-icon">
+                    <span></span><span></span><span></span>
+                </span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="top">
+
+        <!-- ======= HERO ======= -->
+        <section class="hero" aria-label="Introduction">
+            <div class="hero-inner">
+                <div class="hero-badge" id="hero-role">
+                    <span class="badge-dot"></span>
+                    <span id="hero-role-text">Loading…</span>
+                </div>
+
+                <h1 class="hero-title" id="hero-name">Parthiv Patel</h1>
+
+                <p class="hero-summary" id="hero-summary"></p>
+
+                <div class="hero-actions">
+                    <a id="resume-link" class="btn btn-primary" href="#" target="_blank" rel="noopener">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        Download Resume
+                    </a>
+                    <a class="btn btn-outline" href="#projects">
+                        View Work
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                </div>
+
+                <div class="hero-stats" id="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">1+</span>
+                        <span class="stat-label">Years Exp.</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">10+</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat-divider" aria-hidden="true"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">9.01</span>
+                        <span class="stat-label">CGPA</span>
+                    </div>
+                </div>
+
+                <ul class="hero-meta" id="hero-meta" aria-label="Contact details"></ul>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="avatar-ring">
+                    <div class="avatar-inner">
+                        <span class="avatar-initials" id="avatar-initials">PP</span>
+                    </div>
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                    <div class="ring ring-3"></div>
+                </div>
+                <div class="floating-chips" id="floating-chips">
+                    <span class="fchip fchip-1">FastAPI</span>
+                    <span class="fchip fchip-2">React</span>
+                    <span class="fchip fchip-3">Python</span>
+                    <span class="fchip fchip-4">AWS</span>
+                    <span class="fchip fchip-5">GenAI</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= ABOUT ======= -->
+        <section id="about" class="section" aria-label="About">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">01 — About</span>
+                    <h2 class="section-title">Who I Am</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text-col">
+                        <p class="about-text" id="about-text"></p>
+                        <div class="about-highlights">
+                            <div class="ahlite">
+                                <div class="ahlite-icon">⚡</div>
+                                <div>
+                                    <strong>Performance First</strong>
+                                    <p>Async-optimized APIs with minimal latency</p>
+                                </div>
+                            </div>
+                            <div class="ahlite">
+                                <div class="ahlite-icon">🤖</div>
+                                <div>
+                                    <strong>AI Integration</strong>
+                                    <p>RAG systems using OpenAI & Gemini APIs</p>
+                                </div>
+                            </div>
+                            <div class="ahlite">
+                                <div class="ahlite-icon">☁️</div>
+                                <div>
+                                    <strong>Cloud Native</strong>
+                                    <p>Deployed & scaled on AWS EC2 and S3</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-info-col" id="about-info-col">
+                        <div class="info-card">
+                            <h3>Contact Info</h3>
+                            <ul class="info-list" id="info-list"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= EXPERIENCE ======= -->
+        <section id="experience" class="section" aria-label="Experience">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">02 — Experience</span>
+                    <h2 class="section-title">Career Path</h2>
+                </div>
+                <div id="experience-list" class="timeline"></div>
+            </div>
+        </section>
+
+        <!-- ======= PROJECTS ======= -->
+        <section id="projects" class="section" aria-label="Projects">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">03 — Projects</span>
+                    <h2 class="section-title">Featured Builds</h2>
+                </div>
+                <div id="project-list" class="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- ======= SKILLS ======= -->
+        <section id="skills" class="section" aria-label="Skills">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">04 — Toolkit</span>
+                    <h2 class="section-title">Skills & Tools</h2>
+                </div>
+                <p class="toolkit-summary" id="toolkit-summary"></p>
+                <div class="toolkit-highlights" id="toolkit-highlights"></div>
+                <div id="skills-groups" class="skills-groups"></div>
+            </div>
+        </section>
+
+        <!-- ======= EDUCATION ======= -->
+        <section id="education" class="section" aria-label="Education">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">05 — Education</span>
+                    <h2 class="section-title">Academic Background</h2>
+                </div>
+                <ul id="education-list" class="education-list"></ul>
+            </div>
+        </section>
+
+        <!-- ======= CONTACT ======= -->
+        <section id="contact" class="section contact-section" aria-label="Contact">
+            <div class="section-inner">
+                <div class="contact-glow" aria-hidden="true"></div>
+                <span class="section-tag">06 — Contact</span>
+                <h2 class="contact-title">Let's Build Something <em>Extraordinary</em></h2>
+                <p class="contact-sub" id="contact-line"></p>
+                <div id="contact-links" class="contact-links"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <p id="footer-note"></p>
+    </footer>
+
+    <script src="profile-data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
